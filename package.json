@@ -1,0 +1,28 @@
+{
+  "name": "http-snap",
+  "version": "1.0.0",
+  "description": "Snapshot HTTP API responses and detect structural changes over time — git-friendly, zero dependencies, CI-ready",
+  "bin": {
+    "http-snap": "./bin/http-snap.js"
+  },
+  "keywords": [
+    "api",
+    "http",
+    "snapshot",
+    "testing",
+    "diff",
+    "cli",
+    "json",
+    "monitoring",
+    "developer-tools"
+  ],
+  "author": "Rushabh Shah",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rushabh5000/http-snap"
+  }
+}
