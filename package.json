@@ -1,9 +1,9 @@
 {
-  "name": "http-snap",
+  "name": "@lowdep/http-snap",
   "version": "1.0.0",
   "description": "Snapshot HTTP API responses and detect structural changes over time — git-friendly, zero dependencies, CI-ready",
   "bin": {
-    "http-snap": "./bin/http-snap.js"
+    "http-snap": "bin/http-snap.js"
   },
   "keywords": [
     "api",
@@ -30,8 +30,18 @@
   "engines": {
     "node": ">=14"
   },
+  "files": [
+    "bin/"
+  ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/Rushabh5000/http-snap"
+    "url": "git+https://github.com/Rushabh5000/http-snap.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Rushabh5000/http-snap/issues"
+  },
+  "homepage": "https://github.com/Rushabh5000/http-snap#readme",
+  "publishConfig": {
+    "access": "public"
   }
 }
