@@ -1,5 +1,8 @@
 # http-snap
 
+![Zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen) ![Node](https://img.shields.io/badge/node-%3E%3D14-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
+
+
 Save a snapshot of an HTTP API's **response structure**, then check if the structure ever changes.
 
 Ignores value changes — only flags when keys are added, removed, or change type. Snapshots are stored as plain JSON files you can commit to git, so your whole team gets alerted when an upstream API breaks.
@@ -163,3 +166,19 @@ Each file looks like:
 ## License
 
 MIT
+
+---
+
+## Keywords
+
+`api snapshot` · `response schema` · `contract testing` · `api structure diff` · `schema snapshot` · `api regression` · `json shape` · `api monitoring` · `zero dependencies` · `cli`
+
+---
+
+<div align="center">
+
+**Built to solve, shared to help — Rushabh Shah 🛠️✨**
+
+<sub>One of 40+ zero-dependency developer CLI tools — no <code>node_modules</code>, ever.</sub>
+
+</div>

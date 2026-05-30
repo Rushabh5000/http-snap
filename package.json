@@ -14,7 +14,16 @@
     "cli",
     "json",
     "monitoring",
-    "developer-tools"
+    "developer-tools",
+    "api snapshot",
+    "response schema",
+    "contract testing",
+    "api structure diff",
+    "schema snapshot",
+    "api regression",
+    "json shape",
+    "api monitoring",
+    "zero dependencies"
   ],
   "author": "Rushabh Shah",
   "license": "MIT",
