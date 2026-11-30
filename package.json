@@ -1,7 +1,7 @@
 {
   "name": "@lowdep/http-snap",
-  "version": "1.0.0",
-  "description": "Snapshot HTTP API responses and detect structural changes over time — git-friendly, zero dependencies, CI-ready",
+  "version": "1.0.1",
+  "description": "Snapshot HTTP API responses and detect structural changes over time â€” git-friendly, zero dependencies, CI-ready",
   "bin": {
     "http-snap": "bin/http-snap.js"
   },

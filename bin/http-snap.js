@@ -150,8 +150,13 @@ async function resolveAndFetch(rawUrl) {
 
 // ─── CLI ──────────────────────────────────────────────────────────────────────
 const args     = process.argv.slice(2);
+const VALUE_FLAGS = new Set(['--header']);
 const flags    = new Set(args.filter(a => a.startsWith('-')));
-const positional = args.filter(a => !a.startsWith('-'));
+const positional = [];
+for (let i = 0; i < args.length; i++) {
+  if (args[i].startsWith('-')) { if (VALUE_FLAGS.has(args[i])) i++; }
+  else positional.push(args[i]);
+}
 const [cmd, name, target] = positional;
 
 const strict   = flags.has('--strict');
