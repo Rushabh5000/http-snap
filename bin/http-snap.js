@@ -8,7 +8,7 @@ const fs     = require('fs');
 const os     = require('os');
 const url    = require('url');
 
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 const SNAP_DIR = '.http-snaps';
 
 // ─── ANSI helpers ─────────────────────────────────────────────────────────────
